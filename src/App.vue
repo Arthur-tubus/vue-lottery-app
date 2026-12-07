@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { RouterView, useRoute } from 'vue-router'
-import AuthLayout from '@/layouts/AuthLayout.vue'
-import DefaultLayout from '@/layouts/DefaultLayout.vue'
+import { computed } from "vue";
+import { RouterView, useRoute } from "vue-router";
+import AuthLayout from "@/layouts/AuthLayout.vue";
+import DefaultLayout from "@/layouts/DefaultLayout.vue";
 
-const route = useRoute()
-const layout = computed(() => (route.meta.layout === 'auth' ? AuthLayout : DefaultLayout))
+const route = useRoute();
+const layout = computed(() => (route.meta.layout === "auth" ? AuthLayout : DefaultLayout));
 </script>
 
 <template>
